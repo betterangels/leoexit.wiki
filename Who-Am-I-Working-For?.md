@@ -28,7 +28,7 @@ Board Members and Executives
 
 Companies:
 
-Google
+[Google, Inc.](https://littlesis.org/org/151/Google_Inc.)
 
 [Keyhole, Inc.](https://littlesis.org/org/160179/Keyhole_Corp) [Now Google Earth]
 
