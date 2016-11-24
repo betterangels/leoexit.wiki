@@ -1,8 +1,6 @@
 *TO DO: Information should be arranged so as to outline DIRECT links and ties between law enforcement activities / departments and the affiliated private interests and beneficiaries, NOT vague lists of companies and people as below:*
 
-[Department of Homeland Security](https://littlesis.org/org/14617/Department_of_Homeland_Security)
-
-Board Members and Executives
+[Department of Homeland Security](https://littlesis.org/org/14617/Department_of_Homeland_Security) Board Members and Executives
 
 * Peggy Sherry - Chief Financial Officer (Apr 9 '12→)
 * James M Loy   US Coast Guard admiral - Deputy Secretary (May 30 '02→'05)
@@ -16,7 +14,6 @@ Board Members and Executives
 * Tom Ridge   Lobbyist; Secretary of Homeland Security under George W Bush; former US.. - Secretary of Homeland Security (Jan 24 '03→Feb 1 '05)
 * Richard Barth - Assistant Secretary, Policy Development at U.S. Department of Homeland Security (past) *
 
-Companies:
 
 [Google, Inc.](https://littlesis.org/org/151/Google_Inc.)
 
