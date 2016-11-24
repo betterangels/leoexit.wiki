@@ -2,12 +2,9 @@
 
 Board Members and Executives
 
-* Peggy Sherry
-* Chief Financial Officer (Apr 9 '12→)   [ +1 ]
-* James M Loy   US Coast Guard admiral
-* Deputy Secretary (May 30 '02→'05)
-* Philip J Perry   DHS General Counsel
-* General Counsel ('05→Feb '07)
+* Peggy Sherry - Chief Financial Officer (Apr 9 '12→)   [ +1 ]
+* James M Loy   US Coast Guard admiral - Deputy Secretary (May 30 '02→'05)
+* Philip J Perry   DHS General Counsel - General Counsel ('05→Feb '07)
 * Nuala O’Connor   President & CEO of Center for Democracy and Technology - Chief Privacy Officer (past)
 * Frank Libutti   Retired Lt. General, former Undersecretary at DHS - Undersecretary for Information Analysis and Infrastructure Protection (May '03→Feb '05)
 * Joseph Clancy   24th Director of the US Secret Service - Director for National Special Security Events (Oct '01→Mar '03)
