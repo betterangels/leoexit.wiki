@@ -1,18 +1,6 @@
-*TO DO: Information should be arranged so as to outline DIRECT links and ties between law enforcement activities / departments and the affiliated private interests and beneficiaries, NOT vague lists of companies and people as below*
+*TO DO: Information should be arranged so as to outline DIRECT links and ties between law enforcement activities / departments and the affiliated private interests and beneficiaries, NOT vague lists of companies and people as below:*
 
 [Department of Homeland Security](https://littlesis.org/org/14617/Department_of_Homeland_Security)
-
-[Carla A Hills](https://littlesis.org/person/7814/Carla_A_Hills)
-
-*  JPMorgan Chase & Co.: International advisory board member   [ +1 ]
-*  Chevron: Board Member (past)
-*  AIG: Global insurance company Board Member ('93→Feb '06)
-*  Hills & Company: Chairman
-*  Time Warner Inc.: Board Member (past)
-*  Gilead Sciences, Inc. Biopharmaceutical company: Director ('07→)
-*  TCW Asset Management (private equity firm): Board Member
-*  Latham & Watkins LLP (The world's highest-grossing law firm): Partner (past)
-*  The Coca-Cola Company: International advisory board member
 
 Board Members and Executives
 
@@ -48,8 +36,6 @@ Notable customers
 
 Keyhole boasted an active customer base in several sectors, including real estate, media, urban planning, state and federal governments, defense, homeland security, and intelligence agencies, but at the time of its acquisition its only named customers were US Army CECOM, the United States Department of Defense, the National Imagery and Mapping Agency and the Middlesex County Sheriff's Office.
 
-People
-
 Near the time of its acquisition by Google, Keyhole's management team included the following people:
 
 *   John Hanke, CEO – previously worked for the United States Foreign Service in Washington DC, Myanmar & Indonesia.
@@ -66,3 +52,18 @@ The board also included:
 *     Thomas Gewecke, Sony.
 *     Michael T. Jones, CTO, Intrinsic Graphics.
 *     Rob Painter, In-Q-Tel.
+
+--
+
+
+[Carla A Hills](https://littlesis.org/person/7814/Carla_A_Hills)
+
+*  JPMorgan Chase & Co.: International advisory board member   [ +1 ]
+*  Chevron: Board Member (past)
+*  AIG: Global insurance company Board Member ('93→Feb '06)
+*  Hills & Company: Chairman
+*  Time Warner Inc.: Board Member (past)
+*  Gilead Sciences, Inc. Biopharmaceutical company: Director ('07→)
+*  TCW Asset Management (private equity firm): Board Member
+*  Latham & Watkins LLP (The world's highest-grossing law firm): Partner (past)
+*  The Coca-Cola Company: International advisory board member
