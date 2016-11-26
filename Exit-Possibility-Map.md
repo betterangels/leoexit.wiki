@@ -11,3 +11,10 @@ Resources to aid in conflict points:
 
 
 Flow Chart:
+
+
+Alternatives to Policing:
+
+Martial arts
+Self-defense
+
