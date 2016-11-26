@@ -1,3 +1,8 @@
+_"Every American will be forced to register or suffer not being able to work and earn a living. They will be our chattel, and we will hold the security interest over them forever, by operation of the law merchant under the scheme of secured transactions. Americans, by unknowingly or unwittingly delivering the bills of lading to us will be rendered bankrupt and insolvent, forever to remain economic slaves through taxation, secured by their pledges."_
+
+-Edward Mandell, 1913
+
+
 *TO DO: Information should be arranged so as to outline DIRECT links and ties between law enforcement activities / departments and the affiliated private interests and beneficiaries, NOT vague lists of companies and people as below:*
 
 [Department of Homeland Security](https://littlesis.org/org/14617/Department_of_Homeland_Security) Board Members and Executives
