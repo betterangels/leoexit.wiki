@@ -6,5 +6,7 @@ Who designed the U.S. school system?
 
 Who owns the U.S. school system?
 
+General Education Board - [https://en.wikipedia.org/wiki/General_Education_Board](https://en.wikipedia.org/wiki/General_Education_Board)
+
 
 
