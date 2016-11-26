@@ -57,6 +57,7 @@ The board also included:
 
 --
 
+[Department of Justice](https://littlesis.org/org/14605/United_States_Department_of_Justice)
 
 [Carla A Hills](https://littlesis.org/person/7814/Carla_A_Hills)
 
