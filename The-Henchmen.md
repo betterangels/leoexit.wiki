@@ -5,3 +5,8 @@ _"Let me tell you why you're here. You're here because you know something. What 
 * Prison Economy
 * History of the Police
 
+
+_"Every American will be forced to register or suffer not being able to work and earn a living. They will be our chattel, and we will hold the security interest over them forever, by operation of the law merchant under the scheme of secured transactions. Americans, by unknowingly or unwittingly delivering the bills of lading to us will be rendered bankrupt and insolvent, forever to remain economic slaves through taxation, secured by their pledges."_
+
+-Edward Mandell, 1913
+
