@@ -15,6 +15,7 @@ Flow Chart:
 
 Alternatives to Policing:
 
-Martial arts
-Self-defense
-
+* Martial arts
+* Self-defense
+* Investigation
+* Weaponry education
